@@ -324,7 +324,7 @@ let L = 'en';
 const t = o => (o && typeof o==='object') ? (o[L] ?? o.en) : (o ?? '');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const UI = {
-  rvTitle:{en:'Uzhavar AI',ta:'உழவர் AI'}, rvTag:{en:'Prototype for discussion · TNeGA',ta:'விவாதத்திற்கான மாதிரி · TNeGA'},
+  rvTitle:{en:'Uzhavar AI',ta:'உழவர் AI'}, rvTag:{en:'Prototype',ta:'விவாதத்திற்கான'},
   nStart:{en:'1. Start',ta:'1. தொடக்கம்'}, nFarmer:{en:'2. Farmer app',ta:'2. விவசாயி செயலி'}, nOfficer:{en:'3. Officer portal',ta:'3. அலுவலர் தளம்'},
   exL:{en:'Explain screens',ta:'திரை விளக்கம்'},
   uz:{en:'Uzhavar',ta:'உழவர்'}, dept:{en:'Agriculture – Farmers Welfare Department',ta:'வேளாண்மை – உழவர் நலத் துறை'},
